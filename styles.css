@@ -132,6 +132,10 @@ section {
 .contact p {
   color: #94a3b8;
 }
+.project-card.featured {
+  border: 1px solid #3b82f6;
+  transform: scale(1.02);
+}
 
 /* MOBILE */
 @media (max-width: 768px) {
